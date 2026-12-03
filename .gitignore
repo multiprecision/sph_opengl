@@ -405,3 +405,5 @@ FodyWeavers.xsd
 
 # Build
 /build/**
+
+/undergraduate_thesis/
